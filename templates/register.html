@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+  <h2>Créer un compte</h2>
+  {% if msg %}
+  <div class="alert {% if 'succès' in msg %}success{% else %}error{% endif %}">{{ msg }}</div>
+  {% endif %}
+  <form method="post">
+    <input type="text" name="name" placeholder="Nom complet" required>
+    <input type="text" name="username" placeholder="Username" required>
+    <input type="password" name="password" placeholder="Mot de passe" required>
+    <button type="submit">Register</button>
+  </form>
+  <p>Vous avez déjà un compte? <a href="/">Connexion</a></p>
+</div>
+</body>
+</html>

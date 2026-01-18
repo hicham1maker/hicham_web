@@ -1,0 +1,37 @@
+{
+    "admin": {
+        "name": "admin hicham",
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "admin"
+    },
+    "hicham": {
+        "name": "hicham alaoui",
+        "password": "d29164185bd87e31419d0ccbc4d1727bd813ef9d5d6ae7cd738ce5b8b7de2f35",
+        "role": "user"
+    },
+    "hafid": {
+        "name": "HAFID ALAOUI",
+        "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+        "role": "user"
+    },
+    "hafido": {
+        "name": "HAFID ALAOUI",
+        "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+        "role": "user"
+    },
+    "admin hicham": {
+        "name": "admin hicham alaoui",
+        "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "role": "user"
+    },
+    "maman ": {
+        "name": "aziza saffour",
+        "password": "d271a04383cac9099854a4bff976358684182abd960f879485de7e8abc7f43de",
+        "role": "user"
+    },
+    "zakaria": {
+        "name": "zakaria alaoui",
+        "password": "42dbc9f932cebc5800448a5bd91399d36a10b309228ffdc754d88be9a539c409",
+        "role": "user"
+    }
+}

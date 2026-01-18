@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Admin Panel 👑</h2>
+    <ul class="admin-list">
+    {% for user, data in users.items() %}
+        <li>{{ data.name }} ({{ user }}) - {{ data.role }}</li>
+    {% endfor %}
+    </ul>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/logout">Logout</a>
+</div>
+</body>
+</html>

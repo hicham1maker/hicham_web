@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Bienvenue {{ user.name }}!</h2>
+    <p><strong>Nom d'utilisateur:</strong> {{ user.username }}</p>
+    <p><strong>Rôle:</strong> {{ user.role }}</p>
+
+    <div style="margin: 20px 0;">
+        <a href="/profile">Profile</a>
+        {% if user.role == "admin" %}
+        <a href="/admin">Admin Panel</a>
+        {% endif %}
+        <a href="/about">About</a>
+        <a href="/logout">Déconnexion</a>
+    </div>
+</div>
+</body>
+</html>

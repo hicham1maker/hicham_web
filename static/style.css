@@ -1,0 +1,109 @@
+/* --- Reset básico --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+    animation: bgAnim 15s infinite alternate;
+}
+
+@keyframes bgAnim {
+    0% {background: linear-gradient(135deg, #667eea, #764ba2);}
+    50% {background: linear-gradient(135deg, #43cea2, #185a9d);}
+    100% {background: linear-gradient(135deg, #ff758c, #ff7eb3);}
+}
+
+.container, .profile-card {
+    background: rgba(255,255,255,0.95);
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    max-width: 400px;
+    margin: 15px;
+    transition: transform 0.3s;
+}
+
+.container:hover, .profile-card:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #4b2b7f;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4b2b7f;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #37205a;
+}
+
+a {
+    text-decoration: none;
+    color: #4b2b7f;
+    font-size: 14px;
+    margin: 5px;
+}
+
+a:hover {
+    color: #37205a;
+}
+
+.profile-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #4b2b7f;
+}
+
+.admin-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-weight: 500;
+}
+
+.alert {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.success { background-color: #d4edda; color: #155724; }
+.error { background-color: #f8d7da; color: #721c24; }

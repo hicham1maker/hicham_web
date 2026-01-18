@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="profile-card">
+    <img src="{{ url_for('static', filename='avatar.png') }}" alt="Avatar">
+    <h2>{{ user.name }}</h2>
+    <p><strong>Nom d'utilisateur:</strong> {{ user.username }}</p>
+    <p><strong>Rôle:</strong> {{ user.role }}</p>
+
+    <a href="/dashboard">Dashboard</a>
+    {% if user.role == "admin" %}
+    <a href="/admin">Admin Panel</a>
+    {% endif %}
+    <a href="/about">About</a>
+    <a href="/logout">Déconnexion</a>
+</div>
+</body>
+</html>
